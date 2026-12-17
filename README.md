@@ -81,4 +81,4 @@ Esta skill cuida do **estilo** da peça. Ela **não** confere jurisprudência ne
 
 ## 👤 Créditos
 
-Criado por **Simião Cavalcante** — [Instagram @prof.simiao](https://www.instagram.com/prof.simiao) · [X @simiao_c](https://x.com/simiao_c). Contribuições e sugestões são bem-vindas — abra uma *issue* ou *pull request*.
+Criado por **Simião Cavalcante** — [Instagram @simiao_cavalcante](https://www.instagram.com/simiao_cavalcante) · [X @simiao](https://x.com/simiao). Contribuições e sugestões são bem-vindas — abra uma *issue* ou *pull request*.
